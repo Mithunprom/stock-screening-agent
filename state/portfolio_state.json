@@ -1,14 +1,8 @@
 {
   "cash": 1000.0,
   "current_day": "2026-12-24",
-  "day_start_equity": 2631.8,
+  "day_start_equity": 1000.0,
   "kill_switch_active": false,
-  "positions": {
-    "AAPL": {
-      "avg_entry": 110.0,
-      "quantity": 10.0,
-      "ticker": "AAPL"
-    }
-  },
+  "positions": {},
   "realized_pnl": 0.0
 }
