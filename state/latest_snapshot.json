@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24T12:29:43.359619-08:00",
+  "as_of": "2026-12-25T12:26:54.064120-08:00",
   "market_context": {
     "qqq_last": 273.9,
     "qqq_ret_1d": 0.014256619144602745,
@@ -86,7 +86,7 @@
     },
     "governance": {
       "drift_check": 0.07596976519346928,
-      "last_update": "2026-12-24T12:29:43.359619-08:00",
+      "last_update": "2026-12-25T12:26:54.064120-08:00",
       "leakage_guard": "strict trailing features and shifted next-period targets",
       "missingness": {
         "catalyst": 0.625,
@@ -114,33 +114,24 @@
   "paper_actions": [],
   "portfolio_metrics": {
     "cash": 1000.0,
-    "equity": 2631.8,
-    "gross_exposure": 1631.8000000000002,
-    "gross_exposure_pct": 0.6200319173189452,
+    "equity": 1000.0,
+    "gross_exposure": 0,
+    "gross_exposure_pct": 0.0,
     "intraday_drawdown": 0.0,
     "kill_switch_active": false,
     "realized_pnl": 0.0
   },
   "portfolio_state": {
     "cash": 1000.0,
-    "current_day": "2026-12-24",
-    "day_start_equity": 2631.8,
+    "current_day": "2026-12-25",
+    "day_start_equity": 1000.0,
     "kill_switch_active": false,
     "realized_pnl": 0.0
   },
-  "positions": [
-    {
-      "avg_entry": 110.0,
-      "mark": 163.18,
-      "market_value": 1631.8000000000002,
-      "quantity": 10.0,
-      "ticker": "AAPL",
-      "unrealized_pnl": 531.8000000000001
-    }
-  ],
+  "positions": [],
   "recommendations": [
     {
-      "action": "HOLD",
+      "action": "WATCH",
       "atr_pct": 0.01948330502687654,
       "avg_dollar_volume_20d": 804487121.9975,
       "catalyst": "company news",
@@ -910,7 +901,7 @@
   ],
   "watchlist": [
     {
-      "action": "HOLD",
+      "action": "WATCH",
       "caveats": "public-data signal stack only",
       "close": 163.18,
       "conviction_label": "Strong",
