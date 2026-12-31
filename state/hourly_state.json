@@ -1,20 +1,6 @@
 {
-  "as_of": "2026-12-30T12:31:12.780605-08:00",
-  "deltas": [
-    {
-      "action": "WATCH",
-      "catalyst": "company news",
-      "catalyst_confidence": 0.25,
-      "change_reason": "volatility_drag=-0.035, momentum=-0.006, intraday=+0.001",
-      "event_risk_score": 0.2,
-      "fused_confidence": 0.9999999979388463,
-      "invalidation_text": "Close below 156.82 (about 2.0x ATR below reference).",
-      "risk_label": "RISKY",
-      "ticker": "AAPL",
-      "ts_score": -0.046210556406053885,
-      "why_short": "volatility_drag=-0.035, momentum=-0.006, intraday=+0.001"
-    }
-  ],
+  "as_of": "2026-12-31T12:45:49.559042-08:00",
+  "deltas": [],
   "rows": [
     {
       "action": "HOLD",
